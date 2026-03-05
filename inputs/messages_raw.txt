@@ -1,0 +1,87 @@
+--- Message 1 ---
+Hello, my name is Ahmed Saber and I want to inquire about your marketing services.
+You can reach me at ahmed.saber@gmail.com or call me on +201012345678.
+Our company website is https://www.sabercorp.com. Looking forward to hearing from you.
+
+--- Message 2 ---
+This is Sara from Dubai. Contact me at sara.marketing@hotmail.com
+Phone: +971501234567
+We also have a secondary line: +971551234567
+Visit our portfolio at http://www.sara-designs.ae
+
+--- Message 3 ---
+مرحباً، أنا خالد من الرياض. أريد التواصل معكم بخصوص حملة إعلانية.
+إيميلي: khaled.ads@yahoo.com
+رقمي: +966501234567
+موقعنا: https://khaled-marketing.sa
+
+--- Message 4 ---
+Hey team, just dropping my contact details here for the records.
+Email: nour.hassan99@outlook.com | Backup: nour.work@gmail.com
+Mobile: 01112345678
+Website: www.nourdesign.com
+
+--- Message 5 ---
+Dear support, I have submitted a request last week. No reply yet!
+My contact: dina.farouk@gmail.com
+Alternative email: dina.backup@yahoo.com
+Phone: +20 101 234 5678
+Please check https://support.example.com/ticket/4521
+
+--- Message 6 ---
+Inquiry from Tarek — tarek.nasser@hotmail.com
+Company site: http://tareksolutions.net
+Direct line: +966 55 987 6543
+
+--- Message 7 ---
+أرجو التواصل معي في أقرب وقت.
+البريد: amira.samir@gmail.com
+الهاتف: 01234567890
+الموقع: https://amira-store.com/contact
+
+--- Message 8 ---
+Hi, Omar here. I run a small agency.
+Email: omar.agency@gmail.com
+Phone numbers: +201098765432 and +971521234567
+Check us out at www.omar-agency.com or https://omar-agency.com/about
+
+--- Message 9 ---
+من فضلك تواصل معي على هذا الإيميل: mona.creative@outlook.com
+أو على الرقم: +966512345678
+موقع شركتنا: https://www.mona-creative.sa
+
+--- Message 10 ---
+Hello! Rania from Alexandria.
+Contact: rania.alex@gmail.com
+Phone: 01512345678
+Our Facebook page: https://www.facebook.com/rania.designs
+Portfolio: http://rania-portfolio.com
+
+--- Message 11 ---
+This message has no contact info, just a general complaint about delivery times.
+The package was supposed to arrive on Monday but still nothing.
+Please escalate this issue to the manager.
+
+--- Message 12 ---
+هذه رسالة من محمود للتأكيد على الاجتماع.
+تواصل: mahmoud.conf@gmail.com
+هاتف: +20 112 345 6789
+رابط الاجتماع: https://meet.google.com/xyz-abcd-123
+
+--- Message 13 ---
+Forwarded contact details for Layla:
+layla.hr@company.com | layla.personal@yahoo.com
+Phones: 01098765432, +966501112233
+Website: www.layla-hr.com
+
+--- Message 14 ---
+Quick note — reach us at info@marketpro.com
+Sales team: sales@marketpro.com
+Support: support@marketpro.com
+Main site: https://www.marketpro.com
+Phone: +20 100 999 8877
+
+--- Message 15 ---
+No emails or phones in this one.
+Just wanted to say great work on the last campaign!
+Really impressive results overall.
